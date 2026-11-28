@@ -1,0 +1,57 @@
+[
+  {
+    "id": "travel_style",
+    "question": "你更喜欢哪种旅行风格？",
+    "category": "travel_style",
+    "options": [
+      {"value": "NATURE", "label": "🏔️ 自然风光", "description": "山海湖林，拥抱大自然"},
+      {"value": "CITY", "label": "🏙️ 城市风光", "description": "摩登都市，感受城市魅力"},
+      {"value": "BALANCED", "label": "⚖️ 均衡搭配", "description": "自然与城市兼得"}
+    ]
+  },
+  {
+    "id": "pace",
+    "question": "你喜欢的旅行节奏是？",
+    "category": "pace",
+    "options": [
+      {"value": "INTENSE", "label": "🏃 特种兵式", "description": "紧凑高效，一天打卡多个景点"},
+      {"value": "RELAXED", "label": "🌿 慢节奏", "description": "悠闲自在，不赶时间"},
+      {"value": "MODERATE", "label": "🚶 适中节奏", "description": "有张有弛，劳逸结合"}
+    ]
+  },
+  {
+    "id": "food_style",
+    "question": "你对美食的偏好是？",
+    "category": "food_style",
+    "options": [
+      {"value": "STREET", "label": "🍢 街边美食", "description": "路边摊、夜市、地道小吃"},
+      {"value": "FINE_DINING", "label": "🍽️ 高档餐厅", "description": "精致料理、米其林推荐"},
+      {"value": "MIXED", "label": "🎲 混合体验", "description": "地道小吃和高档餐厅都试试"}
+    ]
+  },
+  {
+    "id": "activity_prefs",
+    "question": "你喜欢哪些类型的活动？（可多选）",
+    "category": "activity",
+    "multi": true,
+    "options": [
+      {"value": "CULTURAL", "label": "🏛️ 文化体验", "description": "博物馆、历史古迹、艺术展览"},
+      {"value": "ADVENTURE", "label": "🧗 探险户外", "description": "徒步、登山、潜水、极限运动"},
+      {"value": "SHOPPING", "label": "🛍️ 购物血拼", "description": "商场、夜市、免税店"},
+      {"value": "FOOD", "label": "🍜 美食之旅", "description": "寻访当地特色美食"},
+      {"value": "PHOTOGRAPHY", "label": "📸 摄影打卡", "description": "网红景点、绝美拍照地"},
+      {"value": "RELAXATION", "label": "💆 休闲放松", "description": "温泉、SPA、海滩躺平"}
+    ]
+  },
+  {
+    "id": "accommodation",
+    "question": "你偏好哪种住宿类型？",
+    "category": "accommodation",
+    "options": [
+      {"value": "LUXURY", "label": "🏨 豪华酒店", "description": "五星级、度假村、高端服务"},
+      {"value": "FAMILY", "label": "🏠 家庭式住宿", "description": "公寓、套房、适合家庭"},
+      {"value": "BNB", "label": "🏡 特色民宿", "description": "当地特色民宿、客栈"},
+      {"value": "HOSTEL", "label": "🎒 青年旅舍", "description": "经济实惠、社交氛围"}
+    ]
+  }
+]

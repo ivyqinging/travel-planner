@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Claude Design global styles */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-ink-900 font-sans;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  h1 { @apply text-3xl md:text-4xl; }
+  h2 { @apply text-2xl md:text-3xl; }
+  h3 { @apply text-xl md:text-2xl; }
+  h4 { @apply text-lg md:text-xl; }
+}
+
+@layer components {
+  /* Card component base */
+  .card-base {
+    @apply bg-white rounded-card shadow-card border border-border-light;
+  }
+
+  .card-hover {
+    @apply card-base transition-shadow duration-200 hover:shadow-card-hover;
+  }
+
+  /* Button base */
+  .btn-primary {
+    @apply bg-warm-400 text-white rounded-button px-6 py-3 font-medium
+           transition-all duration-200 hover:bg-warm-500 active:bg-warm-600
+           focus:outline-none focus:ring-2 focus:ring-warm-400 focus:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-ink-900 rounded-button px-6 py-3 font-medium
+           border border-border-light
+           transition-all duration-200 hover:bg-cream-100
+           focus:outline-none focus:ring-2 focus:ring-ink-400 focus:ring-offset-2;
+  }
+
+  .btn-ghost {
+    @apply text-ink-500 rounded-button px-4 py-2 font-medium
+           transition-all duration-200 hover:bg-cream-100 hover:text-ink-900;
+  }
+
+  /* Input base */
+  .input-base {
+    @apply w-full bg-white border border-border-light rounded-button px-4 py-3
+           text-ink-900 placeholder-ink-400
+           transition-all duration-200
+           focus:outline-none focus:border-warm-400 focus:ring-2 focus:ring-warm-400/20;
+  }
+
+  .select-base {
+    @apply input-base appearance-none cursor-pointer bg-no-repeat;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236B6B6B' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-position: right 12px center;
+    padding-right: 2.5rem;
+  }
+
+  /* Badge/tag */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-warm {
+    @apply badge bg-warm-400/10 text-warm-500;
+  }
+
+  .badge-neutral {
+    @apply badge bg-cream-200 text-ink-700;
+  }
+
+  /* Progress bar */
+  .progress-track {
+    @apply w-full h-2 bg-cream-200 rounded-full overflow-hidden;
+  }
+
+  .progress-fill {
+    @apply h-full bg-warm-400 rounded-full transition-all duration-500 ease-out;
+  }
+}
+
+/* Leaflet overrides for Claude Design */
+.leaflet-container {
+  @apply rounded-card;
+  height: 400px;
+}
